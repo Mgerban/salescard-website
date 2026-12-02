@@ -28,12 +28,6 @@ Create a new Render **Static Site**:
 - Publish Directory: `.`
 - Root Directory: leave empty if these files are in the repo root
 
-## Legal placeholder to update before app submission
-
-Replace this in `privacy.html` and `data-protection.html`:
-
-`[Insert legal name and business address before launch]`
-
 ## Local preview
 
 From this folder:
