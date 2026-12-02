@@ -143,10 +143,36 @@
           workflows.
         </p>
         <p>
-          SalesCard’s use and transfer of information received from Google
-          APIs adheres to the Google API Services User Data Policy, including
-          the Limited Use requirements. Google user data is not sold, used
-          for advertising, or used to train general-purpose AI models.
+          Gmail synchronisation can copy message headers and metadata,
+          snippets, message text or HTML, and user-selected attachments into
+          the SalesCard CRM relationship history. Google Calendar workflows
+          can access event details, attendee information and availability,
+          and can create, update or cancel events when the user requests it.
+          SalesCard can send email through the connected account only for a
+          user-directed action.
+        </p>
+        <p>
+          Google sign-in remains available when a user declines an individual
+          Gmail or Google Calendar permission. Those capabilities are then
+          unavailable; device-calendar access uses separate operating-system
+          permission where supported. Connecting Google is optional.
+        </p>
+        <p>
+          Disconnecting Google stops SalesCard from using the connection for
+          future Google API access and requests token revocation where
+          supported. It does not itself erase email or calendar information
+          already copied into CRM records; those records must be deleted
+          separately or through account deletion. Shared CRM information can
+          be visible to workspace members who have been granted access.
+        </p>
+        <p>
+          SalesCard follows the Google API Services User Data Policy,
+          including its Limited Use requirements. Google API data is not sold
+          or used for advertising or general-purpose AI model training. The
+          reviewed server flows do not automatically send synchronized Gmail
+          message content to AI providers. If a user separately submits
+          Google-derived information to an AI feature, that user-directed
+          submission is processed by the provider identified for that feature.
         </p>
         </section><section><h2>6. Microsoft data</h2>
         <p>
@@ -177,6 +203,14 @@
         <p>
           Backup copies and security logs may remain for a limited period
           before routine deletion.
+        </p>
+        <p>
+          Disconnecting a provider and deleting copied CRM correspondence
+          are separate actions. SalesCard does not currently publish a
+          provider-data-specific fixed retention period; the applicable
+          account, workspace and legal retention settings and backup cycle
+          govern deletion. Contact support to request deletion of copied
+          correspondence or other account data.
         </p>
         </section><section><h2>9. Security</h2>
         <p>

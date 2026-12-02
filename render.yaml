@@ -9,6 +9,39 @@ services:
         value: application/json
     routes:
       - type: rewrite
+        source: /privacy
+        destination: /privacy.html
+      - type: rewrite
+        source: /terms
+        destination: /terms.html
+      - type: rewrite
+        source: /imprint
+        destination: /imprint.html
+      - type: rewrite
+        source: /data-protection
+        destination: /data-protection.html
+      - type: rewrite
+        source: /data-processing
+        destination: /data-processing.html
+      - type: rewrite
+        source: /delete-account
+        destination: /delete-account.html
+      - type: rewrite
+        source: /account-deletion
+        destination: /account-deletion.html
+      - type: rewrite
+        source: /security
+        destination: /security.html
+      - type: rewrite
+        source: /subprocessors
+        destination: /subprocessors.html
+      - type: rewrite
+        source: /legal
+        destination: /legal.html
+      - type: rewrite
+        source: /support
+        destination: /support.html
+      - type: rewrite
         source: /reset-password
         destination: /reset-password/index.html
       - type: rewrite
